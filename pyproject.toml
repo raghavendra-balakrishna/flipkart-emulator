@@ -1,0 +1,12 @@
+[project]
+name = "android-shopping-agent"
+version = "0.1.0"
+description = "Lab harness: AI agents shopping in the Flipkart Android app, for agent-detection research (see PLAN.md)"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "openai>=2.0",
+    "pyyaml>=6.0",
+]
+
+[tool.uv]
+package = false

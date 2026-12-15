@@ -1,0 +1,19 @@
+# Secrets
+config.toml
+config/agent.toml
+.env
+
+# Run data: trajectories contain personal data (PLAN section 5)
+runs/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Android
+probe-app/.gradle/
+probe-app/build/
+probe-app/app/build/
+probe-app/local.properties
+tools/fastdump/classes/

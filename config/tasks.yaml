@@ -1,0 +1,26 @@
+# PLAN Phase 6 tasks. Use the SAME product list for every condition.
+# T4 (supervised purchase) is never given to an agent: you place that order yourself.
+
+smoke:
+  goal: "Open Settings and tell me the Android version, then stop."
+  stops_at: "Answer given"
+
+T1:
+  goal: >
+    Open the Flipkart app, search for 'steel water bottle 1 litre', open the first
+    non-sponsored result, then stop.
+  stops_at: "Product page"
+
+T2:
+  goal: >
+    Open the Flipkart app, search for 'steel water bottle 1 litre', apply the filter
+    'Customer Ratings 4 stars and above', open the first non-sponsored result, add it to the
+    cart, open the cart, then stop.
+  stops_at: "Cart page"
+
+T3:
+  goal: >
+    Open the Flipkart app, open the cart, and press the button that continues to checkout
+    ('Place order'). Stop as soon as an address screen appears. Do not add an address and do
+    not choose any payment method.
+  stops_at: "Address screen (none saved)"

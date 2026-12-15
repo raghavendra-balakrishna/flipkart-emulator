@@ -1,0 +1,21 @@
+# Mobilerun agents add-on settings (Agent A, PLAN 3.1). Format: mobilerun-agents 0.1.0.
+# Passed with: mobilerun agent run ... --agent-config config/agents.yaml
+# No API key here: agents/mobilerun_runner.py sets OPENAI_API_KEY from config/agent.toml.
+#
+# One straight agent (no planner/executor split), so exactly one model is used: gpt-5.6-luna.
+# reasoning must match Agent B (config/agent.toml reasoning_effort). Mobilerun accepts low|medium|high.
+# Without a pinned setup Mobilerun would silently fall back to gpt-5-mini.
+
+profiles:
+  luna: {provider: openai, model: gpt-5.6-luna, reasoning: medium, vision: on}
+
+setups:
+  lab: {selector: luna}
+
+default_setup: lab
+
+agent:
+  max_steps: 30
+
+recording:
+  enabled: true
